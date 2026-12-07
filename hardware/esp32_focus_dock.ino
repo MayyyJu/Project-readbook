@@ -8,14 +8,14 @@
 #include <time.h>
 
 // --- Configuration Wi-Fi & Firebase ---
-#define WIFI_SSID "1272_2.4GHz"
-#define WIFI_PASSWORD "meijimamrom"
+#define WIFI_SSID "-"
+#define WIFI_PASSWORD "-"
 #define DATABASE_URL                                                           \
-  "https://readbook-may-default-rtdb.asia-southeast1.firebasedatabase.app/"
+  "-"
 
-#define API_KEY "AIzaSyBgYBkuAVq-PdwWJxo4gmyyB-O4Xilsar8"
-#define USER_EMAIL "test0readbook@timer.com"
-#define USER_PASSWORD "Mayyynarakkk83"
+#define API_KEY "-"
+#define USER_EMAIL "-"
+#define USER_PASSWORD "-"
 
 // --- Pin Definitions ---
 #define DHTPIN 4 // D4
